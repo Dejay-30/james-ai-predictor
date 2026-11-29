@@ -1,8 +1,8 @@
 {
- "week": 22,
- "date": "2026-11-28",
+ "week": 23,
+ "date": "2026-12-05",
  "season": "2026/2027",
- "updatedAt": "2026-11-28T14:25:15+00:00",
+ "updatedAt": "2026-11-29T14:28:00+00:00",
  "credit": "Paper scans published by FortuneSoccer.com and UKFootballPools.com - view the originals at their sites. Keys are read from each week's published sheets (OCR pass over the scans). JAP adds the combined verdict and the FootyStats xG model check on top.",
  "papers": [
   {
@@ -10,179 +10,27 @@
    "name": "Bob Morton",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-bob-morton-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-bob-morton-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-bob-morton-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-bob-morton-2026-page-4.jpg"
-   ],
-   "keys": {
-    "banker": [
-     "42",
-     "44",
-     "13",
-     "32",
-     "2",
-     "4",
-     "5",
-     "21"
-    ],
-    "nap": [
-     "16",
-     "5",
-     "4",
-     "30",
-     "21"
-    ],
-    "draw": [
-     "11",
-     "15",
-     "37"
-    ],
-    "tips": [
-     "41",
-     "17"
-    ],
-    "pairs": [
-     [
-      28,
-      11
-     ],
-     [
-      3,
-      4
-     ],
-     [
-      16,
-      12
-     ],
-     [
-      12,
-      24
-     ],
-     [
-      18,
-      10
-     ],
-     [
-      11,
-      25
-     ]
-    ]
-   },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "pages": [],
+   "keys": {},
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "capital-international",
    "name": "Capital International",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-capital-international-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-capital-international-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-capital-international-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-capital-international-2026-page-4.jpg"
-   ],
-   "keys": {
-    "banker": [
-     "15",
-     "47",
-     "7",
-     "5"
-    ],
-    "nap": [
-     "44"
-    ],
-    "draw": [
-     "14"
-    ],
-    "tips": [
-     "18"
-    ],
-    "pairs": [
-     [
-      28,
-      11
-     ],
-     [
-      13,
-      6
-     ],
-     [
-      4,
-      2
-     ],
-     [
-      22,
-      41
-     ],
-     [
-      21,
-      22
-     ],
-     [
-      4,
-      14
-     ]
-    ]
-   },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "pages": [],
+   "keys": {},
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "soccer-x-research",
    "name": "Soccer 'X' Research",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-soccer-x-research-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-soccer-x-research-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-soccer-x-research-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-soccer-x-research-2026-page-4.jpg"
-   ],
-   "keys": {
-    "banker": [
-     "17",
-     "13",
-     "22"
-    ],
-    "nap": [
-     "23",
-     "15",
-     "8",
-     "2",
-     "1"
-    ],
-    "pairs": [
-     [
-      25,
-      2
-     ],
-     [
-      7,
-      3
-     ],
-     [
-      22,
-      5
-     ],
-     [
-      4,
-      5
-     ],
-     [
-      42,
-      2
-     ],
-     [
-      5,
-      3
-     ]
-    ]
-   },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "pages": [],
+   "keys": {},
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "premier-soccer",
@@ -190,54 +38,48 @@
    "family": "Forecast Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-premier-soccer-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-premier-soccer-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-premier-soccer-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-premier-soccer-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-premier-soccer-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-premier-soccer-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-premier-soccer-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-premier-soccer-2026-page-4.jpg"
    ],
    "keys": {
     "banker": [
-     "41",
-     "42"
+     "24",
+     "18"
     ],
     "nap": [
-     "31",
-     "35",
-     "10",
-     "41",
-     "26"
-    ],
-    "draw": [
-     "32",
-     "37"
-    ],
-    "tips": [
-     "42",
-     "25",
-     "11",
-     "12"
+     "2",
+     "20",
+     "1",
+     "6",
+     "35"
     ],
     "pairs": [
      [
-      28,
-      29
-     ],
-     [
-      10,
+      40,
       15
      ],
      [
-      21,
+      5,
+      27
+     ],
+     [
+      40,
+      6
+     ],
+     [
+      48,
       11
      ],
      [
-      35,
+      8,
       30
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "new-soccer",
@@ -245,34 +87,61 @@
    "family": "Forecast Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-new-soccer-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-new-soccer-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-new-soccer-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-new-soccer-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-new-soccer-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-new-soccer-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-new-soccer-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-new-soccer-2026-page-4.jpg"
    ],
    "keys": {
     "banker": [
-     "2",
-     "14",
-     "32",
-     "31",
-     "43",
-     "12"
+     "30",
+     "35",
+     "22",
+     "40",
+     "49"
     ],
     "nap": [
-     "27",
-     "20",
-     "34",
-     "42",
-     "14"
+     "6",
+     "15",
+     "14",
+     "4",
+     "41"
     ],
     "draw": [
-     "42",
-     "21"
+     "41"
+    ],
+    "tips": [
+     "23",
+     "41",
+     "18",
+     "44",
+     "35"
+    ],
+    "pairs": [
+     [
+      12,
+      4
+     ],
+     [
+      22,
+      8
+     ],
+     [
+      2,
+      21
+     ],
+     [
+      40,
+      15
+     ],
+     [
+      2,
+      26
+     ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "london-weekend",
@@ -280,53 +149,98 @@
    "family": "Forecast Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-london-weekend-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-london-weekend-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-london-weekend-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-london-weekend-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-london-weekend-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-london-weekend-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-london-weekend-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-london-weekend-2026-page-4.jpg"
    ],
    "keys": {
+    "banker": [
+     "36"
+    ],
     "nap": [
-     "38",
-     "42"
+     "14",
+     "20",
+     "2"
     ],
     "draw": [
-     "43"
+     "17"
+    ],
+    "tips": [
+     "7"
     ],
     "pairs": [
      [
-      13,
-      8
+      29,
+      44
      ],
      [
-      9,
-      5
+      32,
+      7
      ],
      [
-      4,
-      24
-     ],
-     [
-      4,
-      29
-     ],
-     [
-      7,
-      9
+      45,
+      37
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "winner-target",
    "name": "Winner Target",
    "family": "Forecast Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 22 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-winner-target-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-winner-target-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-winner-target-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-winner-target-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "11",
+     "3",
+     "5",
+     "23",
+     "24",
+     "45",
+     "2"
+    ],
+    "draw": [
+     "15",
+     "30"
+    ],
+    "tips": [
+     "29",
+     "1"
+    ],
+    "pairs": [
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "happy-joe",
@@ -334,38 +248,47 @@
    "family": "Pool Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-happy-joe-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-happy-joe-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-happy-joe-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-happy-joe-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-happy-joe-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-happy-joe-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-happy-joe-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-happy-joe-2026-page-4.jpg"
    ],
    "keys": {
     "banker": [
-     "26",
-     "2",
-     "30"
+     "9",
+     "4",
+     "15",
+     "7"
     ],
     "nap": [
-     "42"
+     "15",
+     "7",
+     "5",
+     "13",
+     "2"
     ],
     "draw": [
-     "40"
+     "13",
+     "1"
     ],
     "tips": [
-     "2",
-     "16",
-     "3",
-     "4"
+     "1",
+     "46",
+     "48"
     ],
     "pairs": [
+     [
+      2,
+      3
+     ],
      [
       2,
       29
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "right-on-fixtures",
@@ -373,39 +296,45 @@
    "family": "Pool Papers",
    "npages": 2,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-right-on-fixtures-2026-back-page.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-right-on-fixtures-2026-front-page.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-right-on-fixtures-2026-back-page.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-right-on-fixtures-2026-front-page.jpg"
    ],
    "keys": {
+    "draw": [
+     "2"
+    ],
+    "tips": [
+     "15"
+    ],
     "pairs": [
      [
+      2,
+      3
+     ],
+     [
       4,
-      5
+      22
      ],
      [
-      7,
-      37
-     ],
-     [
-      3,
-      44
-     ],
-     [
-      10,
-      19
-     ],
-     [
-      11,
+      2,
       32
      ],
      [
-      14,
-      15
+      3,
+      39
+     ],
+     [
+      4,
+      42
+     ],
+     [
+      2,
+      46
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "temple-of-draws",
@@ -413,77 +342,58 @@
    "family": "Pool Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-temple-of-draws-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-temple-of-draws-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-temple-of-draws-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-temple-of-draws-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-temple-of-draws-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-temple-of-draws-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-temple-of-draws-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-temple-of-draws-2026-page-4.jpg"
    ],
    "keys": {
-    "nap": [
-     "45",
-     "49",
-     "31",
-     "29",
-     "8"
+    "banker": [
+     "15",
+     "2",
+     "12"
     ],
-    "draw": [
-     "17"
+    "nap": [
+     "5",
+     "9",
+     "3",
+     "23",
+     "21"
     ],
     "pairs": [
      [
-      4,
-      3
+      19,
+      45
      ],
      [
-      39,
-      4
+      13,
+      23
      ],
      [
-      40,
-      4
+      33,
+      43
      ],
      [
-      29,
+      21,
       31
      ],
      [
-      23,
-      2
+      37,
+      38
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "winstar",
    "name": "Winstar",
    "family": "Pool Papers",
    "npages": 4,
-   "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-winstar-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-winstar-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-winstar-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-winstar-2026-page-4.jpg"
-   ],
-   "keys": {
-    "banker": [
-     "1",
-     "13"
-    ],
-    "pairs": [
-     [
-      2,
-      4
-     ],
-     [
-      12,
-      7
-     ]
-    ]
-   },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "pages": [],
+   "keys": {},
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "great-soccer",
@@ -492,7 +402,7 @@
    "npages": 4,
    "pages": [],
    "keys": {},
-   "note": "Week 22 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "magnificent-soccer",
@@ -500,40 +410,26 @@
    "family": "Late News Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-magnificent-soccer-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-magnificent-soccer-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-magnificent-soccer-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-magnificent-soccer-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-magnificent-soccer-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-magnificent-soccer-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-magnificent-soccer-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-magnificent-soccer-2026-page-4.jpg"
    ],
    "keys": {
-    "banker": [
-     "16",
-     "9",
-     "36"
-    ],
     "nap": [
-     "48",
-     "27"
+     "14",
+     "4",
+     "8",
+     "12",
+     "29"
     ],
     "tips": [
-     "41",
-     "12",
-     "35",
-     "33"
-    ],
-    "pairs": [
-     [
-      2,
-      3
-     ],
-     [
-      2,
-      23
-     ]
+     "37",
+     "34"
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "happy-weekend",
@@ -541,38 +437,33 @@
    "family": "Late News Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-happy-weekend-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-happy-weekend-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-happy-weekend-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-happy-weekend-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-happy-weekend-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-happy-weekend-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-happy-weekend-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-happy-weekend-2026-page-4.jpg"
    ],
    "keys": {
     "nap": [
-     "18",
-     "1",
-     "19",
-     "27"
+     "9",
+     "2"
     ],
     "tips": [
-     "4",
-     "5",
-     "33",
-     "11",
-     "41"
+     "1",
+     "32"
     ],
     "pairs": [
      [
-      10,
-      5
+      46,
+      47
      ],
      [
-      34,
-      32
+      44,
+      33
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "tripple-xxx-soccer",
@@ -581,7 +472,7 @@
    "npages": 4,
    "pages": [],
    "keys": {},
-   "note": "Week 22 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "unity-pools-guide",
@@ -589,25 +480,38 @@
    "family": "Late News Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-unity-pools-guide-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-unity-pools-guide-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-unity-pools-guide-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-unity-pools-guide-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-unity-pools-guide-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-unity-pools-guide-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-unity-pools-guide-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-unity-pools-guide-2026-page-4.jpg"
    ],
    "keys": {
+    "banker": [
+     "43"
+    ],
     "nap": [
-     "35",
-     "44",
-     "15",
-     "11",
-     "4"
+     "21",
+     "2",
+     "24",
+     "20",
+     "36"
+    ],
+    "draw": [
+     "15"
     ],
     "tips": [
-     "9"
+     "13",
+     "14"
+    ],
+    "pairs": [
+     [
+      11,
+      5
+     ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "bigwin-soccer",
@@ -615,31 +519,41 @@
    "family": "Late News Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-bigwin-soccer-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-bigwin-soccer-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-bigwin-soccer-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-bigwin-soccer-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-bigwin-soccer-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-bigwin-soccer-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-bigwin-soccer-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-bigwin-soccer-2026-page-4.jpg"
    ],
    "keys": {
     "banker": [
-     "45",
      "9",
-     "6"
+     "30",
+     "38",
+     "42"
     ],
     "nap": [
      "9",
-     "2",
-     "43",
-     "6",
-     "14"
+     "3",
+     "7",
+     "38",
+     "45"
+    ],
+    "draw": [
+     "13"
     ],
     "tips": [
-     "37",
-     "45"
+     "24",
+     "27"
+    ],
+    "pairs": [
+     [
+      27,
+      30
+     ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "pools-telegraph",
@@ -647,88 +561,66 @@
    "family": "Late News Papers",
    "npages": 16,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-10.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-11.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-12.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-13.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-14.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-4.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-5.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-6.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-7.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-8.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-pools-telegraph-2026-page-9.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-10.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-11.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-12.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-13.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-14.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-4.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-5.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-6.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-7.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-8.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-pools-telegraph-2026-page-9.jpg"
    ],
    "keys": {
-    "nap": [
-     "45"
+    "banker": [
+     "30"
     ],
-    "draw": [
-     "46"
+    "nap": [
+     "2"
     ],
     "pairs": [
      [
-      32,
+      6,
+      26
+     ],
+     [
+      24,
       8
      ],
      [
-      5,
-      7
+      23,
+      6
      ],
      [
-      22,
+      16,
       5
+     ],
+     [
+      16,
+      6
      ],
      [
       21,
-      5
-     ],
-     [
-      23,
-      7
-     ],
-     [
-      23,
       8
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "final-results",
    "name": "Final Results",
    "family": "Weekly Papers",
    "npages": 4,
-   "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-final-results-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-final-results-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-final-results-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-final-results-2026-page-4.jpg"
-   ],
-   "keys": {
-    "banker": [
-     "26",
-     "32",
-     "27"
-    ],
-    "pairs": [
-     [
-      12,
-      18
-     ],
-     [
-      3,
-      8
-     ]
-    ]
-   },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "pages": [],
+   "keys": {},
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "the-new-dream",
@@ -736,106 +628,91 @@
    "family": "Weekly Papers",
    "npages": 8,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-the-new-dream-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-the-new-dream-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-the-new-dream-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-the-new-dream-2026-page-4.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-the-new-dream-2026-page-5.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-the-new-dream-2026-page-6.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-the-new-dream-2026-page-7.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-the-new-dream-2026-page-8.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-the-new-dream-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-the-new-dream-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-the-new-dream-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-the-new-dream-2026-page-4.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-the-new-dream-2026-page-5.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-the-new-dream-2026-page-6.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-the-new-dream-2026-page-7.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-the-new-dream-2026-page-8.jpg"
    ],
    "keys": {
     "banker": [
-     "6"
+     "36"
     ],
-    "pairs": [
-     [
-      29,
-      11
-     ],
-     [
-      25,
-      28
-     ]
+    "nap": [
+     "34",
+     "1",
+     "24",
+     "2"
+    ],
+    "tips": [
+     "48"
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "weekly-telegraph",
    "name": "Weekly Telegraph",
    "family": "Weekly Papers",
    "npages": 16,
-   "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-10.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-11.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-12.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-13.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-14.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-15.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-16.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-17.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-18.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-19.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-20.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-21.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-22.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-23.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-24.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-4.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-5.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-6.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-7.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-8.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-weekly-telegraph-2026-page-9.jpg"
-   ],
-   "keys": {
-    "banker": [
-     "35",
-     "6",
-     "5"
-    ],
-    "nap": [
-     "6",
-     "30",
-     "2",
-     "3"
-    ],
-    "pairs": [
-     [
-      41,
-      43
-     ],
-     [
-      22,
-      16
-     ],
-     [
-      20,
-      8
-     ],
-     [
-      21,
-      30
-     ]
-    ]
-   },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "pages": [],
+   "keys": {},
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "mirror-punters-guide",
    "name": "Mirror Punters Guide Int'l",
    "family": "Fortune Late News",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 22 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-mirror-punters-guide-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-mirror-punters-guide-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-mirror-punters-guide-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-mirror-punters-guide-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "10",
+     "1",
+     "24",
+     "30"
+    ],
+    "draw": [
+     "27",
+     "12"
+    ],
+    "tips": [
+     "19"
+    ],
+    "pairs": [
+     [
+      2,
+      3
+     ],
+     [
+      13,
+      3
+     ],
+     [
+      32,
+      33
+     ],
+     [
+      2,
+      16
+     ],
+     [
+      2,
+      18
+     ]
+    ]
+   },
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "sport-x-officer",
@@ -843,36 +720,36 @@
    "family": "Fortune Late News",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sport-x-officer-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sport-x-officer-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sport-x-officer-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sport-x-officer-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-sport-x-officer-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-sport-x-officer-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-sport-x-officer-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-sport-x-officer-2026-page-4.jpg"
    ],
    "keys": {
     "banker": [
-     "26",
-     "27",
-     "7",
-     "48",
-     "49"
+     "7"
     ],
     "nap": [
-     "20",
-     "42",
-     "15",
-     "2"
+     "4",
+     "27",
+     "7"
     ],
     "draw": [
-     "48"
+     "45"
     ],
     "tips": [
-     "9",
-     "22",
-     "8"
+     "28",
+     "29"
+    ],
+    "pairs": [
+     [
+      2,
+      9
+     ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "sporting-informant",
@@ -880,95 +757,59 @@
    "family": "Fortune Late News",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-informant-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-informant-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-informant-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-informant-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-sporting-informant-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-sporting-informant-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-sporting-informant-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-sporting-informant-2026-page-4.jpg"
    ],
    "keys": {
     "banker": [
-     "32"
+     "23"
     ],
     "nap": [
-     "1",
-     "33",
-     "11",
-     "3",
-     "4"
+     "29",
+     "2",
+     "5",
+     "33"
     ],
     "pairs": [
      [
-      3,
+      2,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
       5
      ],
      [
-      19,
-      11
+      4,
+      2
      ],
      [
-      9,
-      6
+      3,
+      2
+     ],
+     [
+      31,
+      2
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "sporting-telegraph",
    "name": "Sporting Telegraph",
    "family": "Telegraph Papers",
    "npages": 8,
-   "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-telegraph-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-telegraph-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-telegraph-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-telegraph-2026-page-4.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-telegraph-2026-page-5.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-telegraph-2026-page-6.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-telegraph-2026-page-7.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-sporting-telegraph-2026-page-8.jpg"
-   ],
-   "keys": {
-    "banker": [
-     "47",
-     "2"
-    ],
-    "nap": [
-     "4",
-     "30",
-     "1",
-     "28"
-    ],
-    "pairs": [
-     [
-      41,
-      43
-     ],
-     [
-      4,
-      5
-     ],
-     [
-      41,
-      44
-     ],
-     [
-      28,
-      3
-     ],
-     [
-      2,
-      37
-     ],
-     [
-      38,
-      39
-     ]
-    ]
-   },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "pages": [],
+   "keys": {},
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   },
   {
    "id": "zetters-pools-guide",
@@ -976,40 +817,41 @@
    "family": "Telegraph Papers",
    "npages": 4,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-zetters-pools-guide-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-zetters-pools-guide-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-zetters-pools-guide-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-zetters-pools-guide-2026-page-4.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-zetters-pools-guide-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-zetters-pools-guide-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-zetters-pools-guide-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-zetters-pools-guide-2026-page-4.jpg"
    ],
    "keys": {
-    "banker": [
-     "3",
-     "30"
-    ],
-    "nap": [
-     "32",
-     "24"
-    ],
-    "tips": [
-     "11"
-    ],
     "pairs": [
      [
       2,
-      38
+      25
+     ],
+     [
+      11,
+      7
      ],
      [
       2,
-      42
+      5
      ],
      [
-      6,
-      21
+      22,
+      8
+     ],
+     [
+      31,
+      8
+     ],
+     [
+      24,
+      8
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "willy-tips",
@@ -1017,56 +859,63 @@
    "family": "Telegraph Papers",
    "npages": 8,
    "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-willy-tips-2026-page-1.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-willy-tips-2026-page-2.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-willy-tips-2026-page-3.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-willy-tips-2026-page-4.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-willy-tips-2026-page-5.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-willy-tips-2026-page-6.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-willy-tips-2026-page-7.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-willy-tips-2026-page-8.jpg"
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-willy-tips-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-willy-tips-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-willy-tips-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-willy-tips-2026-page-4.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-willy-tips-2026-page-5.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-willy-tips-2026-page-6.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-willy-tips-2026-page-7.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-willy-tips-2026-page-8.jpg"
    ],
    "keys": {
     "banker": [
+     "42",
      "2",
      "1",
-     "18"
+     "10",
+     "7",
+     "33"
+    ],
+    "nap": [
+     "5",
+     "1"
     ],
     "pairs": [
      [
       2,
-      4
+      35
      ],
      [
-      5,
-      2
+      2,
+      4
      ]
     ]
    },
-   "note": "Keys read from the week 22 scans.",
-   "keysWeek": 22
+   "note": "Keys read from the week 23 scans.",
+   "keysWeek": 23
   },
   {
    "id": "special-advance-fixtures",
    "name": "Special Advance Fixtures",
    "family": "Weekly papers",
    "npages": 2,
-   "pages": [],
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-special-advance-fixtures-2026-back-page.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-23-special-advance-fixtures-2026-front-page.jpg"
+   ],
    "keys": {},
-   "note": "Week 22 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "note": "Scans are up for week 23 - the key votes are not readable on these sheets yet.",
+   "keysWeek": 23
   },
   {
    "id": "spceial-advance-fixtures",
    "name": "Spceial Advance Fixtures",
    "family": "Weekly papers",
    "npages": 2,
-   "pages": [
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-spceial-advance-fixtures-2026-back-page.jpg",
-    "https://www.fortunesoccer.com/wp-content/uploads/2026/11/week-22-spceial-advance-fixtures-2026-front-page.jpg"
-   ],
+   "pages": [],
    "keys": {},
-   "note": "Scans are up for week 22 - the key votes are not readable on these sheets yet.",
-   "keysWeek": 22
+   "note": "Week 23 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
   }
  ]
 }
