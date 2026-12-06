@@ -1,21 +1,34 @@
 {
  "week": 24,
  "date": "2026-12-12",
- "expected_draws": 8.0,
+ "expected_draws": 9.8,
  "group": "low",
- "group_note": "weeks 1-23 average 11.7 draws; the last five weeks averaged 8.0 - week 24 sits in the low-draw group",
+ "group_note": "weeks 1-23 average 12.0 draws; the last five weeks averaged 9.8 - week 24 sits in the low-draw group",
  "picks": [
   {
    "no": 24,
    "home": "Crawley",
    "away": "Newport Co.",
-   "score": 67,
+   "score": 69,
    "nfreq": 11,
    "reasons": [
     "slot 24 drew 11 times already this season (weeks 2,4,5,10,11,12,13,14,17,18,21)",
-    "the teams involved have 10 draws between them this season",
+    "the teams involved have 11 draws between them this season",
     "member of repeating pair(s) 12-24, 7-24 - drawn together in weeks 2,4,11,12,14,17,21; 5,10,12,17,18,21",
     "paper keys returned to number 24 in 1 week"
+   ]
+  },
+  {
+   "no": 7,
+   "home": "Charlton",
+   "away": "Swansea",
+   "score": 58,
+   "nfreq": 10,
+   "reasons": [
+    "slot 7 drew 10 times already this season (weeks 1,5,6,7,10,12,17,18,21,23)",
+    "the teams involved have 5 draws between them this season",
+    "member of repeating pair(s) 7-9, 7-24 - drawn together in weeks 1,5,7,12,17,18; 5,10,12,17,18,21",
+    "paper keys returned to number 7 in 3 weeks"
    ]
   },
   {
@@ -31,16 +44,15 @@
    ]
   },
   {
-   "no": 7,
-   "home": "Charlton",
-   "away": "Swansea",
-   "score": 55,
-   "nfreq": 9,
+   "no": 29,
+   "home": "Salford C.",
+   "away": "Colchester",
+   "score": 58,
+   "nfreq": 10,
    "reasons": [
-    "slot 7 drew 9 times already this season (weeks 1,5,6,7,10,12,17,18,21)",
-    "the teams involved have 5 draws between them this season",
-    "member of repeating pair(s) 7-9, 7-24 - drawn together in weeks 1,5,7,12,17,18; 5,10,12,17,18,21",
-    "paper keys returned to number 7 in 3 weeks"
+    "slot 29 drew 10 times already this season (weeks 2,3,4,5,10,13,20,21,22,23)",
+    "the teams involved have 8 draws between them this season",
+    "member of repeating pair(s) 24-29, 20-29 - drawn together in weeks 2,4,5,10,13,21; 2,5,10,13,21"
    ]
   },
   {
@@ -70,26 +82,14 @@
    ]
   },
   {
-   "no": 29,
-   "home": "Salford C.",
-   "away": "Colchester",
-   "score": 55,
-   "nfreq": 9,
-   "reasons": [
-    "slot 29 drew 9 times already this season (weeks 2,3,4,5,10,13,20,21,22)",
-    "the teams involved have 8 draws between them this season",
-    "member of repeating pair(s) 24-29, 20-29 - drawn together in weeks 2,4,5,10,13,21; 2,5,10,13,21"
-   ]
-  },
-  {
    "no": 1,
    "home": "Fulham",
    "away": "Brentford",
-   "score": 51,
+   "score": 53,
    "nfreq": 7,
    "reasons": [
     "slot 1 drew 7 times already this season (weeks 1,9,10,11,13,15,20)",
-    "the teams involved have 6 draws between them this season",
+    "the teams involved have 7 draws between them this season",
     "member of repeating pair(s) 1-31, 1-32 - drawn together in weeks 1,9,10,13,15; 9,10,11,13,15",
     "paper keys returned to number 1 in 3 weeks"
    ]
@@ -168,27 +168,27 @@
    ]
   },
   {
-   "no": 30,
-   "home": "Shrewsbury",
-   "away": "Port Vale",
-   "score": 37,
-   "nfreq": 7,
+   "no": 14,
+   "home": "Huddersfield",
+   "away": "Leyton O.",
+   "score": 39,
+   "nfreq": 5,
    "reasons": [
-    "slot 30 drew 7 times already this season (weeks 1,8,9,10,13,16,19)",
-    "the teams involved have 6 draws between them this season",
-    "paper keys returned to number 30 in 2 weeks"
+    "slot 14 drew 5 times already this season (weeks 2,8,13,17,23)",
+    "the teams involved have 9 draws between them this season",
+    "paper keys returned to number 14 in 3 weeks"
    ]
   },
   {
-   "no": 10,
-   "home": "West Ham",
-   "away": "Bristol C.",
-   "score": 36,
-   "nfreq": 6,
+   "no": 30,
+   "home": "Shrewsbury",
+   "away": "Port Vale",
+   "score": 39,
+   "nfreq": 7,
    "reasons": [
-    "slot 10 drew 6 times already this season (weeks 8,11,12,14,19,23)",
-    "the teams involved have 6 draws between them this season",
-    "paper keys returned to number 10 in 3 weeks"
+    "slot 30 drew 7 times already this season (weeks 1,8,9,10,13,16,19)",
+    "the teams involved have 7 draws between them this season",
+    "paper keys returned to number 30 in 2 weeks"
    ]
   }
  ],
@@ -206,6 +206,18 @@
    ]
   },
   {
+   "no": 32,
+   "home": "Falkirk",
+   "away": "Aberdeen",
+   "score": 61,
+   "nfreq": 15,
+   "reasons": [
+    "slot 32 produced 15 home wins already this season (weeks 1,4,5,6,7,8,14,16,17,18,19,20,21,22,23)",
+    "Falkirk home have 2 wins as the home side this season",
+    "member of repeating home-win pair(s) 1-32, 14-32 - landed together in weeks 4,5,6,8,14,17,18,19,21,22,23; 1,4,5,6,7,14,16,19,20,21,22"
+   ]
+  },
+  {
    "no": 14,
    "home": "Huddersfield",
    "away": "Leyton O.",
@@ -218,15 +230,15 @@
    ]
   },
   {
-   "no": 32,
-   "home": "Falkirk",
-   "away": "Aberdeen",
+   "no": 11,
+   "home": "Wolves",
+   "away": "Millwall",
    "score": 58,
-   "nfreq": 14,
+   "nfreq": 12,
    "reasons": [
-    "slot 32 produced 14 home wins already this season (weeks 1,4,5,6,7,8,14,16,17,18,19,20,21,22)",
-    "Falkirk home have 2 wins as the home side this season",
-    "member of repeating home-win pair(s) 14-32, 1-32 - landed together in weeks 1,4,5,6,7,14,16,19,20,21,22; 4,5,6,8,14,17,18,19,21,22"
+    "slot 11 produced 12 home wins already this season (weeks 3,4,10,11,14,15,16,17,18,19,20,21)",
+    "Wolves home have 5 wins as the home side this season",
+    "member of repeating home-win pair(s) 11-27, 11-35 - landed together in weeks 3,4,10,14,15,16,18,20,21; 3,4,10,14,15,17,19,20,21"
    ]
   },
   {
@@ -242,6 +254,18 @@
    ]
   },
   {
+   "no": 41,
+   "home": "Peterhead",
+   "away": "Hamilton",
+   "score": 58,
+   "nfreq": 14,
+   "reasons": [
+    "slot 41 produced 14 home wins already this season (weeks 1,2,3,4,5,7,10,13,15,17,19,21,22,23)",
+    "Peterhead home have 2 wins as the home side this season",
+    "member of repeating home-win pair(s) 1-41, 14-41 - landed together in weeks 2,3,4,5,17,19,21,22,23; 1,4,5,7,10,15,19,21,22"
+   ]
+  },
+  {
    "no": 8,
    "home": "Portsmouth",
    "away": "Birmingham",
@@ -250,19 +274,43 @@
    "reasons": [
     "slot 8 produced 14 home wins already this season (weeks 1,2,4,6,7,8,10,11,12,14,17,19,20,23)",
     "Portsmouth home have 1 win as the home side this season",
-    "member of repeating home-win pair(s) 4-8, 8-14 - landed together in weeks 2,4,6,10,12,14,17,19,20; 1,4,6,7,10,12,14,19,20"
+    "member of repeating home-win pair(s) 4-8, 8-32 - landed together in weeks 2,4,6,10,12,14,17,19,20,23; 1,4,6,7,8,14,17,19,20,23"
    ]
   },
   {
-   "no": 11,
-   "home": "Wolves",
-   "away": "Millwall",
+   "no": 39,
+   "home": "C. Rangers",
+   "away": "Queen O&#8217;Sth",
    "score": 56,
    "nfreq": 12,
    "reasons": [
-    "slot 11 produced 12 home wins already this season (weeks 3,4,10,11,14,15,16,17,18,19,20,21)",
-    "Wolves home have 4 wins as the home side this season",
-    "member of repeating home-win pair(s) 11-27, 11-35 - landed together in weeks 3,4,10,14,15,16,18,20,21; 3,4,10,14,15,17,19,20,21"
+    "slot 39 produced 12 home wins already this season (weeks 1,4,8,9,10,13,14,15,16,19,22,23)",
+    "C. Rangers home have 4 wins as the home side this season",
+    "member of repeating home-win pair(s) 14-39, 28-39 - landed together in weeks 1,4,9,10,14,15,16,19,22; 1,8,9,10,13,15,16,19,23"
+   ]
+  },
+  {
+   "no": 5,
+   "home": "Blackburn",
+   "away": "Derby",
+   "score": 55,
+   "nfreq": 11,
+   "reasons": [
+    "slot 5 produced 11 home wins already this season (weeks 1,3,4,8,14,16,17,19,20,21,23)",
+    "Blackburn home have 5 wins as the home side this season",
+    "member of repeating home-win pair(s) 5-32, 1-5 - landed together in weeks 1,4,8,14,16,17,19,20,21,23; 3,4,8,14,17,19,21,23"
+   ]
+  },
+  {
+   "no": 19,
+   "home": "Oxford Utd.",
+   "away": "Blackpool",
+   "score": 55,
+   "nfreq": 13,
+   "reasons": [
+    "slot 19 produced 13 home wins already this season (weeks 1,2,3,5,6,7,10,12,16,18,19,21,23)",
+    "Oxford Utd. home have 2 wins as the home side this season",
+    "member of repeating home-win pair(s) 14-19, 19-27 - landed together in weeks 1,5,6,7,10,12,16,19,21; 2,3,6,7,10,12,16,18,21"
    ]
   },
   {
@@ -278,18 +326,6 @@
    ]
   },
   {
-   "no": 41,
-   "home": "Peterhead",
-   "away": "Hamilton",
-   "score": 55,
-   "nfreq": 13,
-   "reasons": [
-    "slot 41 produced 13 home wins already this season (weeks 1,2,3,4,5,7,10,13,15,17,19,21,22)",
-    "Peterhead home have 2 wins as the home side this season",
-    "member of repeating home-win pair(s) 14-41, 35-41 - landed together in weeks 1,4,5,7,10,15,19,21,22; 3,4,5,10,13,15,17,19,21"
-   ]
-  },
-  {
    "no": 1,
    "home": "Fulham",
    "away": "Brentford",
@@ -298,43 +334,7 @@
    "reasons": [
     "slot 1 produced 13 home wins already this season (weeks 2,3,4,5,6,8,14,17,18,19,21,22,23)",
     "Fulham home have 1 win as the home side this season",
-    "member of repeating home-win pair(s) 1-32, 1-8 - landed together in weeks 4,5,6,8,14,17,18,19,21,22; 2,4,6,8,14,17,19,23"
-   ]
-  },
-  {
-   "no": 39,
-   "home": "C. Rangers",
-   "away": "Queen O&#8217;Sth",
-   "score": 53,
-   "nfreq": 11,
-   "reasons": [
-    "slot 39 produced 11 home wins already this season (weeks 1,4,8,9,10,13,14,15,16,19,22)",
-    "C. Rangers home have 4 wins as the home side this season",
-    "member of repeating home-win pair(s) 14-39, 28-39 - landed together in weeks 1,4,9,10,14,15,16,19,22; 1,8,9,10,13,15,16,19"
-   ]
-  },
-  {
-   "no": 46,
-   "home": "Angers",
-   "away": "Strasbourg",
-   "score": 53,
-   "nfreq": 11,
-   "reasons": [
-    "slot 46 produced 11 home wins already this season (weeks 2,5,10,11,12,13,14,17,18,19,22)",
-    "Angers home have 4 wins as the home side this season",
-    "member of repeating home-win pair(s) 36-46, 1-46 - landed together in weeks 2,10,11,13,14,17,18,19,22; 2,5,14,17,18,19,22"
-   ]
-  },
-  {
-   "no": 5,
-   "home": "Blackburn",
-   "away": "Derby",
-   "score": 52,
-   "nfreq": 10,
-   "reasons": [
-    "slot 5 produced 10 home wins already this season (weeks 1,3,4,8,14,16,17,19,20,21)",
-    "Blackburn home have 5 wins as the home side this season",
-    "member of repeating home-win pair(s) 5-32, 5-11 - landed together in weeks 1,4,8,14,16,17,19,20,21; 3,4,14,16,17,19,20,21"
+    "member of repeating home-win pair(s) 1-32, 1-41 - landed together in weeks 4,5,6,8,14,17,18,19,21,22,23; 2,3,4,5,17,19,21,22,23"
    ]
   }
  ],
@@ -343,24 +343,24 @@
    "no": 18,
    "home": "Notts Co.",
    "away": "Plymouth",
-   "score": 53,
-   "nfreq": 11,
+   "score": 56,
+   "nfreq": 12,
    "reasons": [
-    "slot 18 produced 11 away wins already this season (weeks 1,3,5,7,9,10,11,13,14,18,21)",
+    "slot 18 produced 12 away wins already this season (weeks 1,3,5,7,9,10,11,13,14,18,21,23)",
     "Plymouth away have 4 wins as the away side this season",
-    "member of repeating away-win pair(s) 16-18, 18-37 - landed together in weeks 1,3,7,13,14,21; 1,5,7,13,14,21"
+    "member of repeating away-win pair(s) 9-18, 16-18 - landed together in weeks 3,9,10,11,13,23; 1,3,7,13,14,21"
    ]
   },
   {
    "no": 38,
    "home": "Alloa",
    "away": "Ross County",
-   "score": 52,
-   "nfreq": 10,
+   "score": 55,
+   "nfreq": 11,
    "reasons": [
-    "slot 38 produced 10 away wins already this season (weeks 3,8,9,13,17,18,19,20,21,22)",
+    "slot 38 produced 11 away wins already this season (weeks 3,8,9,13,17,18,19,20,21,22,23)",
     "Ross County away have 5 wins as the away side this season",
-    "member of repeating away-win pair(s) 8-38, 2-38 - landed together in weeks 3,9,13,18,21,22; 3,13,17,20,22"
+    "member of repeating away-win pair(s) 2-38, 8-38 - landed together in weeks 3,13,17,20,22,23; 3,9,13,18,21,22"
    ]
   },
   {
@@ -400,6 +400,18 @@
    ]
   },
   {
+   "no": 2,
+   "home": "Ipswich",
+   "away": "Newcastle",
+   "score": 43,
+   "nfreq": 9,
+   "reasons": [
+    "slot 2 produced 9 away wins already this season (weeks 3,4,5,11,13,17,20,22,23)",
+    "Newcastle away have 2 wins as the away side this season",
+    "member of repeating away-win pair(s) 2-38, 2-7 - landed together in weeks 3,13,17,20,22,23; 3,4,11,13,22"
+   ]
+  },
+  {
    "no": 37,
    "home": "Raith",
    "away": "G. Morton",
@@ -424,18 +436,6 @@
    ]
   },
   {
-   "no": 2,
-   "home": "Ipswich",
-   "away": "Newcastle",
-   "score": 40,
-   "nfreq": 8,
-   "reasons": [
-    "slot 2 produced 8 away wins already this season (weeks 3,4,5,11,13,17,20,22)",
-    "Newcastle away have 2 wins as the away side this season",
-    "member of repeating away-win pair(s) 2-7, 2-38 - landed together in weeks 3,4,11,13,22; 3,13,17,20,22"
-   ]
-  },
-  {
    "no": 6,
    "home": "Cardiff",
    "away": "Southampton",
@@ -456,7 +456,7 @@
    "reasons": [
     "slot 11 produced 7 away wins already this season (weeks 1,2,5,6,8,12,23)",
     "Millwall away have 3 wins as the away side this season",
-    "member of repeating away-win pair(s) 11-25, 11-36 - landed together in weeks 1,2,5,8,12; 1,5,8,12"
+    "member of repeating away-win pair(s) 11-25, 11-36 - landed together in weeks 1,2,5,8,12; 1,5,8,12,23"
    ]
   },
   {
@@ -488,13 +488,26 @@
    "no": 24,
    "home": "Crawley",
    "away": "Newport Co.",
-   "score": 67,
+   "score": 69,
    "nfreq": 11,
    "reasons": [
     "slot 24 drew 11 times already this season (weeks 2,4,5,10,11,12,13,14,17,18,21)",
-    "the teams involved have 10 draws between them this season",
+    "the teams involved have 11 draws between them this season",
     "member of repeating pair(s) 12-24, 7-24 - drawn together in weeks 2,4,11,12,14,17,21; 5,10,12,17,18,21",
     "paper keys returned to number 24 in 1 week"
+   ]
+  },
+  {
+   "no": 7,
+   "home": "Charlton",
+   "away": "Swansea",
+   "score": 58,
+   "nfreq": 10,
+   "reasons": [
+    "slot 7 drew 10 times already this season (weeks 1,5,6,7,10,12,17,18,21,23)",
+    "the teams involved have 5 draws between them this season",
+    "member of repeating pair(s) 7-9, 7-24 - drawn together in weeks 1,5,7,12,17,18; 5,10,12,17,18,21",
+    "paper keys returned to number 7 in 3 weeks"
    ]
   },
   {
@@ -510,16 +523,15 @@
    ]
   },
   {
-   "no": 7,
-   "home": "Charlton",
-   "away": "Swansea",
-   "score": 55,
-   "nfreq": 9,
+   "no": 29,
+   "home": "Salford C.",
+   "away": "Colchester",
+   "score": 58,
+   "nfreq": 10,
    "reasons": [
-    "slot 7 drew 9 times already this season (weeks 1,5,6,7,10,12,17,18,21)",
-    "the teams involved have 5 draws between them this season",
-    "member of repeating pair(s) 7-9, 7-24 - drawn together in weeks 1,5,7,12,17,18; 5,10,12,17,18,21",
-    "paper keys returned to number 7 in 3 weeks"
+    "slot 29 drew 10 times already this season (weeks 2,3,4,5,10,13,20,21,22,23)",
+    "the teams involved have 8 draws between them this season",
+    "member of repeating pair(s) 24-29, 20-29 - drawn together in weeks 2,4,5,10,13,21; 2,5,10,13,21"
    ]
   },
   {
@@ -549,26 +561,14 @@
    ]
   },
   {
-   "no": 29,
-   "home": "Salford C.",
-   "away": "Colchester",
-   "score": 55,
-   "nfreq": 9,
-   "reasons": [
-    "slot 29 drew 9 times already this season (weeks 2,3,4,5,10,13,20,21,22)",
-    "the teams involved have 8 draws between them this season",
-    "member of repeating pair(s) 24-29, 20-29 - drawn together in weeks 2,4,5,10,13,21; 2,5,10,13,21"
-   ]
-  },
-  {
    "no": 1,
    "home": "Fulham",
    "away": "Brentford",
-   "score": 51,
+   "score": 53,
    "nfreq": 7,
    "reasons": [
     "slot 1 drew 7 times already this season (weeks 1,9,10,11,13,15,20)",
-    "the teams involved have 6 draws between them this season",
+    "the teams involved have 7 draws between them this season",
     "member of repeating pair(s) 1-31, 1-32 - drawn together in weeks 1,9,10,13,15; 9,10,11,13,15",
     "paper keys returned to number 1 in 3 weeks"
    ]
@@ -647,14 +647,26 @@
    ]
   },
   {
+   "no": 14,
+   "home": "Huddersfield",
+   "away": "Leyton O.",
+   "score": 39,
+   "nfreq": 5,
+   "reasons": [
+    "slot 14 drew 5 times already this season (weeks 2,8,13,17,23)",
+    "the teams involved have 9 draws between them this season",
+    "paper keys returned to number 14 in 3 weeks"
+   ]
+  },
+  {
    "no": 30,
    "home": "Shrewsbury",
    "away": "Port Vale",
-   "score": 37,
+   "score": 39,
    "nfreq": 7,
    "reasons": [
     "slot 30 drew 7 times already this season (weeks 1,8,9,10,13,16,19)",
-    "the teams involved have 6 draws between them this season",
+    "the teams involved have 7 draws between them this season",
     "paper keys returned to number 30 in 2 weeks"
    ]
   },
@@ -684,15 +696,14 @@
    ]
   },
   {
-   "no": 14,
-   "home": "Huddersfield",
-   "away": "Leyton O.",
+   "no": 35,
+   "home": "Dunfermline",
+   "away": "Stenhsemuir",
    "score": 34,
-   "nfreq": 4,
+   "nfreq": 6,
    "reasons": [
-    "slot 14 drew 4 times already this season (weeks 2,8,13,17)",
-    "the teams involved have 8 draws between them this season",
-    "paper keys returned to number 14 in 3 weeks"
+    "slot 35 drew 6 times already this season (weeks 1,2,7,8,16,23)",
+    "the teams involved have 8 draws between them this season"
    ]
   },
   {
@@ -732,6 +743,18 @@
    ]
   },
   {
+   "no": 6,
+   "home": "Cardiff",
+   "away": "Southampton",
+   "score": 30,
+   "nfreq": 6,
+   "reasons": [
+    "slot 6 drew 6 times already this season (weeks 4,8,10,11,21,23)",
+    "the teams involved have 3 draws between them this season",
+    "paper keys returned to number 6 in 3 weeks"
+   ]
+  },
+  {
    "no": 15,
    "home": "Luton",
    "away": "Wigan A.",
@@ -756,6 +779,17 @@
    ]
   },
   {
+   "no": 25,
+   "home": "Exeter",
+   "away": "Rochdale",
+   "score": 30,
+   "nfreq": 4,
+   "reasons": [
+    "slot 25 drew 4 times already this season (weeks 3,9,15,22)",
+    "the teams involved have 9 draws between them this season"
+   ]
+  },
+  {
    "no": 43,
    "home": "Lecce",
    "away": "Sassuolo",
@@ -764,6 +798,18 @@
    "reasons": [
     "slot 43 drew 8 times already this season (weeks 3,4,5,6,10,15,19,22)",
     "member of repeating pair(s) 26-43 - drawn together in weeks 3,6,10,15,19,22"
+   ]
+  },
+  {
+   "no": 3,
+   "home": "Liverpool",
+   "away": "Leeds",
+   "score": 29,
+   "nfreq": 5,
+   "reasons": [
+    "slot 3 drew 5 times already this season (weeks 6,11,13,22,23)",
+    "the teams involved have 4 draws between them this season",
+    "paper keys returned to number 3 in 3 weeks"
    ]
   },
   {
@@ -779,17 +825,6 @@
    ]
   },
   {
-   "no": 35,
-   "home": "Dunfermline",
-   "away": "Stenhsemuir",
-   "score": 29,
-   "nfreq": 5,
-   "reasons": [
-    "slot 35 drew 5 times already this season (weeks 1,2,7,8,16)",
-    "the teams involved have 7 draws between them this season"
-   ]
-  },
-  {
    "no": 2,
    "home": "Ipswich",
    "away": "Newcastle",
@@ -802,38 +837,26 @@
    ]
   },
   {
-   "no": 25,
-   "home": "Exeter",
-   "away": "Rochdale",
-   "score": 28,
-   "nfreq": 4,
-   "reasons": [
-    "slot 25 drew 4 times already this season (weeks 3,9,15,22)",
-    "the teams involved have 8 draws between them this season"
-   ]
-  },
-  {
-   "no": 6,
-   "home": "Cardiff",
-   "away": "Southampton",
+   "no": 4,
+   "home": "Man City",
+   "away": "Chelsea",
    "score": 27,
    "nfreq": 5,
    "reasons": [
-    "slot 6 drew 5 times already this season (weeks 4,8,10,11,21)",
+    "slot 4 drew 5 times already this season (weeks 1,3,13,18,22)",
     "the teams involved have 3 draws between them this season",
-    "paper keys returned to number 6 in 3 weeks"
+    "paper keys returned to number 4 in 3 weeks"
    ]
   },
   {
-   "no": 3,
-   "home": "Liverpool",
-   "away": "Leeds",
-   "score": 26,
-   "nfreq": 4,
+   "no": 37,
+   "home": "Raith",
+   "away": "G. Morton",
+   "score": 27,
+   "nfreq": 7,
    "reasons": [
-    "slot 3 drew 4 times already this season (weeks 6,11,13,22)",
-    "the teams involved have 4 draws between them this season",
-    "paper keys returned to number 3 in 3 weeks"
+    "slot 37 drew 7 times already this season (weeks 3,6,8,10,11,16,23)",
+    "the teams involved have 3 draws between them this season"
    ]
   },
   {
@@ -861,15 +884,15 @@
    ]
   },
   {
-   "no": 4,
-   "home": "Man City",
-   "away": "Chelsea",
-   "score": 25,
-   "nfreq": 5,
+   "no": 27,
+   "home": "Oldham",
+   "away": "Gillingham",
+   "score": 26,
+   "nfreq": 4,
    "reasons": [
-    "slot 4 drew 5 times already this season (weeks 1,3,13,18,22)",
-    "the teams involved have 2 draws between them this season",
-    "paper keys returned to number 4 in 3 weeks"
+    "slot 27 drew 4 times already this season (weeks 1,8,11,23)",
+    "the teams involved have 5 draws between them this season",
+    "paper keys returned to number 27 in 2 weeks"
    ]
   },
   {
@@ -896,29 +919,6 @@
    ]
   },
   {
-   "no": 37,
-   "home": "Raith",
-   "away": "G. Morton",
-   "score": 24,
-   "nfreq": 6,
-   "reasons": [
-    "slot 37 drew 6 times already this season (weeks 3,6,8,10,11,16)",
-    "the teams involved have 3 draws between them this season"
-   ]
-  },
-  {
-   "no": 27,
-   "home": "Oldham",
-   "away": "Gillingham",
-   "score": 23,
-   "nfreq": 3,
-   "reasons": [
-    "slot 27 drew 3 times already this season (weeks 1,8,11)",
-    "the teams involved have 5 draws between them this season",
-    "paper keys returned to number 27 in 2 weeks"
-   ]
-  },
-  {
    "no": 33,
    "home": "Kilmarnock",
    "away": "Dundee FC",
@@ -942,6 +942,17 @@
    ]
   },
   {
+   "no": 42,
+   "home": "E. Kilbride",
+   "away": "East Fife",
+   "score": 21,
+   "nfreq": 5,
+   "reasons": [
+    "slot 42 drew 5 times already this season (weeks 3,12,16,18,23)",
+    "the teams involved have 3 draws between them this season"
+   ]
+  },
+  {
    "no": 40,
    "home": "Montrose",
    "away": "Airdrie",
@@ -961,17 +972,6 @@
    "reasons": [
     "slot 44 drew 6 times already this season (weeks 8,12,13,15,20,22)",
     "the teams involved have 1 draw between them this season"
-   ]
-  },
-  {
-   "no": 42,
-   "home": "E. Kilbride",
-   "away": "East Fife",
-   "score": 18,
-   "nfreq": 4,
-   "reasons": [
-    "slot 42 drew 4 times already this season (weeks 3,12,16,18)",
-    "the teams involved have 3 draws between them this season"
    ]
   },
   {
