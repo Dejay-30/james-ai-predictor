@@ -2,7 +2,7 @@
  "week": 25,
  "date": "2026-12-19",
  "season": "2026/2027",
- "updatedAt": "2026-12-13T20:09:57+00:00",
+ "updatedAt": "2026-12-14T23:03:50+00:00",
  "credit": "Paper scans published by FortuneSoccer.com and UKFootballPools.com - view the originals at their sites. Keys are read from each week's published sheets (OCR pass over the scans). JAP adds the combined verdict and the FootyStats xG model check on top.",
  "papers": [
   {
@@ -10,27 +10,153 @@
    "name": "Bob Morton",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 25 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-bob-morton-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-bob-morton-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-bob-morton-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-bob-morton-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "7",
+     "31",
+     "1",
+     "18",
+     "3",
+     "34",
+     "49"
+    ],
+    "draw": [
+     "37"
+    ],
+    "pairs": [
+     [
+      9,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      12,
+      24
+     ],
+     [
+      25,
+      10
+     ],
+     [
+      22,
+      7
+     ],
+     [
+      14,
+      10
+     ]
+    ]
+   },
+   "note": "Keys read from the week 25 scans.",
+   "keysWeek": 25
   },
   {
    "id": "capital-international",
    "name": "Capital International",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 25 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-capital-international-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-capital-international-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-capital-international-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-capital-international-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "20",
+     "45"
+    ],
+    "nap": [
+     "47"
+    ],
+    "pairs": [
+     [
+      19,
+      12
+     ],
+     [
+      2,
+      42
+     ],
+     [
+      2,
+      41
+     ],
+     [
+      24,
+      12
+     ],
+     [
+      2,
+      24
+     ]
+    ]
+   },
+   "note": "Keys read from the week 25 scans.",
+   "keysWeek": 25
   },
   {
    "id": "soccer-x-research",
    "name": "Soccer 'X' Research",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 25 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-soccer-x-research-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-soccer-x-research-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-soccer-x-research-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-soccer-x-research-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "38",
+     "18"
+    ],
+    "nap": [
+     "20",
+     "2",
+     "7"
+    ],
+    "tips": [
+     "1"
+    ],
+    "pairs": [
+     [
+      3,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      22,
+      12
+     ]
+    ]
+   },
+   "note": "Keys read from the week 25 scans.",
+   "keysWeek": 25
   },
   {
    "id": "premier-soccer",
@@ -100,9 +226,30 @@
    "name": "Winstar",
    "family": "Pool Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 25 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-winstar-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-winstar-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-winstar-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-winstar-2026-page-4.jpg"
+   ],
+   "keys": {
+    "pairs": [
+     [
+      16,
+      11
+     ],
+     [
+      44,
+      2
+     ],
+     [
+      7,
+      2
+     ]
+    ]
+   },
+   "note": "Keys read from the week 25 scans.",
+   "keysWeek": 25
   },
   {
    "id": "great-soccer",
@@ -219,9 +366,25 @@
    "name": "Final Results",
    "family": "Weekly Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 25 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-final-results-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-final-results-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-final-results-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-25-final-results-2026-page-4.jpg"
+   ],
+   "keys": {
+    "nap": [
+     "15"
+    ],
+    "pairs": [
+     [
+      12,
+      18
+     ]
+    ]
+   },
+   "note": "Keys read from the week 25 scans.",
+   "keysWeek": 25
   },
   {
    "id": "the-new-dream",

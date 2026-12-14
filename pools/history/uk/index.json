@@ -176,9 +176,16 @@
  },
  {
   "week": 26,
-  "date": "2026-12-26",
+  "date": null,
   "source": "fortunesoccer-results",
   "n": 49,
+  "draws": 0
+ },
+ {
+  "week": 27,
+  "date": null,
+  "source": "fortunesoccer-results",
+  "n": 48,
   "draws": 0
  },
  {
