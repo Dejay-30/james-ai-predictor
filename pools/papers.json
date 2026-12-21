@@ -2,7 +2,7 @@
  "week": 26,
  "date": "2026-12-26",
  "season": "2026/2027",
- "updatedAt": "2026-12-20T10:59:58+00:00",
+ "updatedAt": "2026-12-21T13:23:05+00:00",
  "credit": "Paper scans published by FortuneSoccer.com and UKFootballPools.com - view the originals at their sites. Keys are read from each week's published sheets (OCR pass over the scans). JAP adds the combined verdict and the FootyStats xG model check on top.",
  "papers": [
   {
@@ -10,27 +10,166 @@
    "name": "Bob Morton",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 26 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-bob-morton-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-bob-morton-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-bob-morton-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-bob-morton-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "45",
+     "14",
+     "49",
+     "18",
+     "25",
+     "26",
+     "44",
+     "29"
+    ],
+    "nap": [
+     "37",
+     "35",
+     "1",
+     "2",
+     "15"
+    ],
+    "draw": [
+     "32",
+     "5",
+     "37"
+    ],
+    "tips": [
+     "21",
+     "8"
+    ],
+    "pairs": [
+     [
+      20,
+      12
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      12,
+      23
+     ],
+     [
+      22,
+      11
+     ],
+     [
+      23,
+      11
+     ],
+     [
+      18,
+      10
+     ]
+    ]
+   },
+   "note": "Keys read from the week 26 scans.",
+   "keysWeek": 26
   },
   {
    "id": "capital-international",
    "name": "Capital International",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 26 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-capital-international-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-capital-international-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-capital-international-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-capital-international-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "21",
+     "49",
+     "5"
+    ],
+    "nap": [
+     "24"
+    ],
+    "tips": [
+     "2"
+    ],
+    "pairs": [
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      4,
+      2
+     ]
+    ]
+   },
+   "note": "Keys read from the week 26 scans.",
+   "keysWeek": 26
   },
   {
    "id": "soccer-x-research",
    "name": "Soccer 'X' Research",
    "family": "RSK Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 26 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-soccer-x-research-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-soccer-x-research-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-soccer-x-research-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-soccer-x-research-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "12",
+     "34"
+    ],
+    "nap": [
+     "16",
+     "2",
+     "48",
+     "4",
+     "12"
+    ],
+    "pairs": [
+     [
+      26,
+      12
+     ],
+     [
+      23,
+      5
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      26,
+      7
+     ],
+     [
+      16,
+      2
+     ],
+     [
+      4,
+      40
+     ]
+    ]
+   },
+   "note": "Keys read from the week 26 scans.",
+   "keysWeek": 26
   },
   {
    "id": "premier-soccer",
@@ -195,9 +334,42 @@
    "name": "Happy Joe",
    "family": "Pool Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 26 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-happy-joe-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-happy-joe-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-happy-joe-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-happy-joe-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "5",
+     "30",
+     "1",
+     "6",
+     "16"
+    ],
+    "nap": [
+     "23",
+     "2"
+    ],
+    "draw": [
+     "10",
+     "22"
+    ],
+    "tips": [
+     "49",
+     "15",
+     "40"
+    ],
+    "pairs": [
+     [
+      48,
+      2
+     ]
+    ]
+   },
+   "note": "Keys read from the week 26 scans.",
+   "keysWeek": 26
   },
   {
    "id": "right-on-fixtures",
@@ -292,9 +464,19 @@
    "name": "Winstar",
    "family": "Pool Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 26 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-winstar-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-winstar-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-winstar-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-winstar-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "1"
+    ]
+   },
+   "note": "Keys read from the week 26 scans.",
+   "keysWeek": 26
   },
   {
    "id": "great-soccer",
@@ -515,9 +697,36 @@
    "name": "Final Results",
    "family": "Weekly Papers",
    "npages": 4,
-   "pages": [],
-   "keys": {},
-   "note": "Week 26 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-final-results-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-final-results-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-final-results-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-final-results-2026-page-4.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "43",
+     "24",
+     "14"
+    ],
+    "nap": [
+     "26",
+     "28",
+     "21"
+    ],
+    "pairs": [
+     [
+      9,
+      3
+     ],
+     [
+      27,
+      12
+     ]
+    ]
+   },
+   "note": "Keys read from the week 26 scans.",
+   "keysWeek": 26
   },
   {
    "id": "the-new-dream",
@@ -560,9 +769,76 @@
    "name": "Weekly Telegraph",
    "family": "Weekly Papers",
    "npages": 16,
-   "pages": [],
-   "keys": {},
-   "note": "Week 26 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-4.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-5.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-6.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-7.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-8.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-9.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-10.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-11.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-12.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-13.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-14.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-15.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-16.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-17.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-18.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-19.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-20.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-21.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-22.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-23.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-weekly-telegraph-2026-page-24.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "2",
+     "22",
+     "39",
+     "1",
+     "35",
+     "7"
+    ],
+    "nap": [
+     "4"
+    ],
+    "draw": [
+     "1"
+    ],
+    "pairs": [
+     [
+      26,
+      27
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      7,
+      14
+     ],
+     [
+      43,
+      14
+     ],
+     [
+      23,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "note": "Keys read from the week 26 scans.",
+   "keysWeek": 26
   },
   {
    "id": "mirror-punters-guide",
@@ -639,9 +915,57 @@
    "name": "Sporting Telegraph",
    "family": "Telegraph Papers",
    "npages": 8,
-   "pages": [],
-   "keys": {},
-   "note": "Week 26 scans not found yet for this paper - the tab auto-scans and will surface them when they publish."
+   "pages": [
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-sporting-telegraph-2026-page-1.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-sporting-telegraph-2026-page-2.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-sporting-telegraph-2026-page-3.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-sporting-telegraph-2026-page-4.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-sporting-telegraph-2026-page-5.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-sporting-telegraph-2026-page-6.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-sporting-telegraph-2026-page-7.jpg",
+    "https://www.fortunesoccer.com/wp-content/uploads/2026/12/week-26-sporting-telegraph-2026-page-8.jpg"
+   ],
+   "keys": {
+    "banker": [
+     "1",
+     "4"
+    ],
+    "nap": [
+     "12",
+     "18",
+     "1",
+     "22",
+     "13"
+    ],
+    "pairs": [
+     [
+      11,
+      12
+     ],
+     [
+      10,
+      6
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      23,
+      30
+     ],
+     [
+      34,
+      37
+     ],
+     [
+      43,
+      44
+     ]
+    ]
+   },
+   "note": "Keys read from the week 26 scans.",
+   "keysWeek": 26
   },
   {
    "id": "zetters-pools-guide",
