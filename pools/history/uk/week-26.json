@@ -91,37 +91,37 @@
    "no": 8,
    "home": "Coventry",
    "away": "Chelsea",
-   "ht": "-:-",
-   "gh": null,
-   "ga": null,
+   "ht": "0-:-1",
+   "gh": 1,
+   "ga": 3,
    "draw": false,
-   "status": "Sunday",
+   "status": "Away",
    "drawpct": null,
-   "tip": ""
+   "tip": "2"
   },
   {
    "no": 9,
    "home": "Man Utd.",
    "away": "Nottingham",
-   "ht": "-:-",
-   "gh": null,
-   "ga": null,
+   "ht": "0-:-0",
+   "gh": 2,
+   "ga": 0,
    "draw": false,
-   "status": "Sunday",
+   "status": "Home",
    "drawpct": null,
-   "tip": ""
+   "tip": "1"
   },
   {
    "no": 10,
    "home": "Crystal P.",
    "away": "Arsenal",
-   "ht": "-:-",
-   "gh": null,
-   "ga": null,
-   "draw": false,
-   "status": "Sunday",
+   "ht": "0-:-0",
+   "gh": 1,
+   "ga": 1,
+   "draw": true,
+   "status": "ScoreDraw",
    "drawpct": null,
-   "tip": ""
+   "tip": "X"
   },
   {
    "no": 11,
@@ -583,13 +583,13 @@
    "no": 49,
    "home": "Hearts",
    "away": "Hibernian",
-   "ht": "-:-",
-   "gh": null,
-   "ga": null,
+   "ht": "0-:-0",
+   "gh": 1,
+   "ga": 0,
    "draw": false,
-   "status": "Sunday",
+   "status": "Home",
    "drawpct": null,
-   "tip": "X"
+   "tip": "1"
   }
  ],
  "source": "fortunesoccer-results"
